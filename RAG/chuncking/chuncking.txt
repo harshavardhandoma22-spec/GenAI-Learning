@@ -1,0 +1,56 @@
+Chuncking
+-what is chuncking?
+
+-It converts or splits the document  into small parts(chunks)
+ 
+why it is required ? and can we  take the  entire context?
+
+---No ,if we take entire context(document) ,during retrieval  we wont be getting the relevant chunks.
+
+chuncking helps to retrieval the correct chunks
+
+chuncking techniques
+1) Fixed size chuncking
+2) Chunck overlap or(sliding window)
+3) Sentence based chuncking
+4) Paragraph based chuncking
+5) Recursive chuncking
+6) Semantic chuncking
+7) Document Structured chuncking
+8) Agent - LLM based chuncking
+
+
+1)Fixed size chuncking
+    
+context="Learn Lemmatization with POS Tagging - Codefinity Lemmatization with POS Tagging in NLTK."
+
+chunck_size=20
+ chunck-1---->Learn Lemmatization w
+ chunck-2---->ith POS Tagging - C
+ chunck-3---->odefinity Lemmatizat
+ chunck-4----->ion with POS Tagging
+ chunck-5----> in NLTK
+
+ drawback-- it is fixed size
+   1->breaks the word (doent preserve the word meaning)
+   2->iNo relation between the chuncks 
+   
+
+2)chunck overlap-(sliding window)
+  
+
+context="Learn Lemmatization with POS Tagging - Codefinity Lemmatization with POS Tagging in NLTK."
+
+(chunck_size =20
+overlap=[it should be 20-25% of the chunck_size]
+   -eg:- if chunck size is 100 overlap should be 20-25
+
+
+content="Penn Treebank tags (NLTK pos_tag): Often generated first and mapped to WordNet tags. Examples include NN / NNS / NNP (nouns), VB / VBZ / VBG (verbs), JJ / JJR / JJS (adjectives), and RB / RBR / RBS (adverbs). Universal POS tags (spaCy token.pos_): Uses coarse-grained labels like NOUN, VERB, ADJ, ADV, PROPN, AUX, and DET alongside fine-grained tags (token.tag_) during its pipeline."
+chunck_size=50
+overlap=12
+
+chunck1--->Penn Treebank tags (NLTK pos_tag): Often generated 
+chunkck2-->erated first and mapped to WordNet tags. Examples 
+
+3)Recursive chuncking

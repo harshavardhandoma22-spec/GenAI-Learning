@@ -1,0 +1,11 @@
+LLM
+used for text generation 
+one word after another word  based on previous word and the repetedly used  words
+  --> Limitations 1-hallosination(imaginary solutions)
+.2,context window protocol(forgots long above conservations)
+ architecture -Transformer  1-decoder only (all gpt)
+pretrained models
+--foundation model  pretrained models which is used for text ,video,audio generation
+llm is one of the foundation model used for text generation
+
+

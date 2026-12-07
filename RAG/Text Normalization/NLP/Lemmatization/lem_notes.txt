@@ -1,0 +1,21 @@
+--To overcome the drawback of the  stemming we use lemmatization
+
+What is Lemmatization?
+
+Lemmatization is a NLP Technique that reduces the word 
+to its root or base form as per dictionary[pos].
+
+Example:
+Reading --->Read
+studies--->study
+removing--->remove
+reduces--->reduce
+walking --->walk
+
+stemming 
+studies
+worried
+
+
+
+

@@ -1,0 +1,13 @@
+1. text extraction
+2. remove html tags
+3.remove urls
+4. lowercase
+5.expand contractions
+6.remove emojis
+7.correct speciling
+8.remove punctuation
+9.remove extra whitespaces
+10. remove duplicate sentences
+11. tokenization(converts text into tokens(small parts)) -- token(part of a text)
+12.lemmatization/stemming
+
