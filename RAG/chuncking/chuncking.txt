@@ -53,4 +53,126 @@ overlap=12
 chunck1--->Penn Treebank tags (NLTK pos_tag): Often generated 
 chunkck2-->erated first and mapped to WordNet tags. Examples 
 
-3)Recursive chuncking
+3). Sentence-Based Chunking
+
+Sentence-based chunking divides a document into individual sentences or groups of sentences.
+
+How it works:
+
+Read the complete document.
+Identify sentence boundaries using punctuation such as ., ?, and !.
+Divide the document into chunks containing a fixed number of sentences.
+Optionally use overlap to preserve context between consecutive chunks.
+
+Example:
+
+Original text:
+
+"Machine learning is a branch of artificial intelligence. It allows computers to learn from data. Deep learning is a subset of machine learning. It uses neural networks to learn complex patterns."
+
+If the chunk size is 2 sentences:
+
+Chunk 1:
+"Machine learning is a branch of artificial intelligence. It allows computers to learn from data."
+
+Chunk 2:
+"Deep learning is a subset of machine learning. It uses neural networks to learn complex patterns."
+
+Advantages:
+
+Preserves sentence boundaries.
+Easy to understand and implement.
+Useful when individual sentences carry meaningful information.
+
+Disadvantages:
+
+A single sentence may be too long.
+Important context may be lost when related sentences are separated.
+Chunk sizes may vary depending on sentence length.
+
+Use case: Articles, FAQs, and documents where sentence-level meaning is important.
+
+4). Paragraph-Based Chunking
+
+Paragraph-based chunking divides a document according to its paragraph boundaries.
+
+Each paragraph is treated as a separate chunk, or multiple small paragraphs can be combined to create a larger chunk.
+
+How it works:
+
+Read the document.
+Identify paragraph boundaries, commonly represented by blank lines.
+Split the document into paragraphs.
+Treat each paragraph as a chunk.
+If a paragraph is too large, split it further or combine smaller paragraphs based on a size limit.
+
+Example:
+
+Original text:
+
+"Machine learning is a branch of artificial intelligence. It allows computers to learn from data.
+
+Deep learning is a subset of machine learning. It uses neural networks to learn complex patterns.
+
+Natural language processing helps computers understand human language."
+
+Chunks:
+
+Chunk 1:
+"Machine learning is a branch of artificial intelligence. It allows computers to learn from data."
+
+Chunk 2:
+"Deep learning is a subset of machine learning. It uses neural networks to learn complex patterns."
+
+Chunk 3:
+"Natural language processing helps computers understand human language."
+
+Advantages:
+
+Preserves the context within paragraphs.
+Keeps related information together.
+Simple to implement when documents have clear formatting.
+
+Disadvantages:
+
+Paragraphs can have very different lengths.
+A very long paragraph may exceed the desired chunk size.
+A very short paragraph may not contain enough context.
+
+Use case: Articles, reports, research papers, and educational documents.
+
+5). Recursive Character Text Chunking
+
+Recursive chunking divides text using a hierarchy of separators. It tries to preserve larger meaningful sections first and splits them into smaller sections only when necessary.
+
+It is commonly used in RAG applications through LangChain's RecursiveCharacterTextSplitter.
+
+How it works:
+
+Define a maximum chunk size.
+Provide a hierarchy of separators.
+Try splitting the document using the first separator.
+If a resulting section is still too large, try the next separator.
+Continue until the chunks fit within the specified size.
+Apply overlap between chunks when required.
+
+Common separator hierarchy:
+
+\n\n – Paragraph boundary
+\n – Line boundary
+" " – Word boundary
+"" – Character boundary
+
+Example:
+
+Suppose the original text contains multiple paragraphs, and the maximum chunk size is 100 characters.
+
+The splitter first tries to split at paragraph boundaries (\n\n).
+
+If a paragraph is longer than 100 characters, it tries line boundaries (\n).
+
+If the resulting section is still too large, it tries spaces (" "), and finally individual characters ("").
+
+The goal is to create chunks that fit the size limit while preserving meaningful text boundaries as much as possible.
+
+LangChain implementation:
