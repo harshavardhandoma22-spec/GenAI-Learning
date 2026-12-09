@@ -54,3 +54,4 @@ chunck1--->Penn Treebank tags (NLTK pos_tag): Often generated
 chunkck2-->erated first and mapped to WordNet tags. Examples 
 
 3)Recursive chuncking
+ it uses both chuck_size and chunck_overlap to make the text into chunks by using the 
