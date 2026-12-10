@@ -1,0 +1,23 @@
+RAG(retrival Augmented Generation)
+
+1.what is RAG?
+😒😍👍
+--> it is a technique that Retrive the relevant information  from the extenal source  and used to generate accurate
+    context based  by using LLM
+
+2.where it is used?
+-->chatbots
+         chatbots+AI Agents
+         chatbots +MCP(model context protocol)❤️😘😒👌👍😁₹–
+
+
+3. why it is used?
+ sql requires query to retrive the data from databses and it is not going to get the data from  the context
+ rag is used because it can  get  the information from the context.
+ my mailid is abhi@gmail.com
+ whatsapp  link is https://www.whatspp.com
+
+ it is apart of allm (mainly for domain specific )
+ ❤️😘😒👌👍😁₹–
+ <html>
+ <p>
