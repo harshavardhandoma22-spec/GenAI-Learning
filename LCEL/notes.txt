@@ -1,0 +1,7 @@
+LCEL
+-langchain  expression language
+ it uses 1)prompt
+         2)LLM
+         3)Parser
+    it connets three componnets  with pipe(|) symbol and runs sequentially one after another
+    
