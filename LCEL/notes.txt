@@ -4,4 +4,20 @@ LCEL
          2)LLM
          3)Parser
     it connets three componnets  with pipe(|) symbol and runs sequentially one after another
-    
+LangChain Expression Language (LCEL)
+
+LCEL is a declarative syntax used to compose LangChain components into reusable pipelines.
+
+Core components:
+- PromptTemplate: Formats input variables into prompts.
+- ChatModel: Processes prompts and generates responses.
+- OutputParser: Converts model output into structured or text output.
+- RunnableParallel: Executes multiple chains concurrently.
+- RunnableSequence: Connects components using the | operator.
+
+Example:
+prompt = ChatPromptTemplate.from_template("Explain {topic}")
+chain = prompt | llm | StrOutputParser()
+result = chain.invoke({"topic": "LCEL"})
+
+LCEL provides streaming, asynchronous execution, parallel processing, retry handling, and fallback support. It is commonly used to build document analysis, question-answering, summarization, and retrieval-augmented generation applications.
